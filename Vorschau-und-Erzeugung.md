@@ -7,7 +7,9 @@ Bevor du hunderte Schilder erzeugst, prüfe **einen** Eintrag:
 1. Im Einzelfeld (Karte „2") einen Lagerplatz eingeben — oder im
    Mehrfach-Modus den ersten Eintrag der ersten Unterkategorie nutzen.
 2. Optional: **„Zielbereich einzeichnen"** — eine gestrichelte Linie
-   zeigt, in welchem Bereich der Barcode zentriert wird.
+   zeigt, in welchem Bereich der Barcode zentriert wird. Der Modus wird
+   gemerkt und beim nächsten Start wiederhergestellt (siehe
+   [[Konfiguration]] → Gespeicherte Einstellungen).
 3. **„Vorschau erzeugen"** klicken.
 4. **Klick auf das Bild** öffnet die **Großansicht** (Lightbox) —
    praktisch, um kleine Details zu prüfen. Schließen per Klick auf eine
@@ -33,9 +35,11 @@ Die gestrichelte Linie nutzt die Akzentfarbe des aktiven Designs.
 3. Enthält die Eingabe doch ein Duplikat (auch über Unterkategorien
    hinweg), bricht der Lauf sofort mit einer Meldung ab — korrigieren
    und erneut starten.
-4. Fehler bei einzelnen Einträgen (z. B. unkodierbare Zeichen) stehen im
-   Protokoll und stoppen den Lauf nicht — die restlichen Schilder
-   werden normal erzeugt.
+4. Fehler bei einzelnen Einträgen (z. B. unkodierbare Zeichen) erscheinen
+   im Protokoll als **verständliche deutsche Meldung mit Lösungshinweis**
+   (z. B. „Zeichen an Position 3 ist kein ASCII — die installierte
+   etiket-Version kodiert es nicht in den Barcode…") und stoppen den Lauf
+   nicht — die restlichen Schilder werden normal erzeugt.
 5. Fehlt die Config-Datei einer Unterkategorie (im Dropdown gewählt,
    aber nicht hinterlegt), greift automatisch die globale Konfiguration;
    eine Warnung erscheint im Protokoll.

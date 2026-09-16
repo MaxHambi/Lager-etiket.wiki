@@ -37,6 +37,7 @@ Zielbereich ändert.
 |---|---|---|
 | Dateiname-Präfix | Vorangestellter Text, z. B. `lagerplatz_01A01.png` | `lagerplatz_` |
 | DPI (Metadaten) | Auflösung im PNG — wichtig für exaktes Druckformat | 300 |
+| Raster-DPI Barcode | Effektive Auflösung der Barcode-Rasterung — CLI und Browser nutzen denselben Wert, damit beide identische Schilder erzeugen | 600 |
 
 ## config.json laden / exportieren / zurücksetzen
 
@@ -61,3 +62,33 @@ Typische Feld-Zuordnung „Was will ich ändern?":
 
 Nach jeder Änderung: [[Vorschau und Erzeugung]] prüfen, bevor der
 vollständige Bestand läuft.
+
+## Themes (Aussehen)
+
+Im Protokoll-Panel (**„7 Protokoll & Einstellungen"**) wählt das Dropdown
+**„Theme (Catppuccin)"** das Aussehen:
+
+| Theme | Eindruck |
+|---|---|
+| 🌸 Mocha | dunkel (Standard) |
+| ☕ Macchiato | dunkel, etwas heller |
+| 🌿 Frappé | dunkel, sanfter |
+| 🌻 Latte | hell |
+
+Die Wahl wird **im Browser gespeichert** und beim nächsten Start wieder
+hergestellt. Ohne eigene Wahl richtet sich das Tool nach der
+**Systemeinstellung** (dunkler Modus → Mocha, heller Modus → Latte).
+
+## Gespeicherte Einstellungen
+
+Das Tool merkt sich im Browser (localStorage) und stellt sie beim nächsten
+Start automatisch her:
+
+- **Theme** — letzte manuelle Wahl
+- **„Zielbereich einzeichnen"** — Overlay-Modus der Vorschau
+- **Zuletzt gewählte Vorlage** — wird aus der Vorlagen-Galerie erneut
+  geladen (eigene Dropzone-Dateien können nicht gemerkt werden)
+
+Über den Browser-Datenschutz (Cookies/Site-Daten löschen) werden auch
+diese Einstellungen entfernt — das Tool funktioniert danach trotzdem
+normal, nur ohne Merkung.

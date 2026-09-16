@@ -28,3 +28,5 @@ erzeugen" → als ZIP herunterladen und drucken.
 - In tatsächlicher Größe drucken, **nicht** „An Seite anpassen".
 - Vor großen Läufen immer erst 2–3 Testschilder prüfen
   (idealerweise mit einem echten Scanner).
+- Das Tool merkt sich Theme, Overlay-Modus und die letzte Vorlage im
+  Browser — beim nächsten Start ist alles wie du es verlassen hast.

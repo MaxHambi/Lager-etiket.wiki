@@ -27,6 +27,9 @@ Laufs oder zum Weitergeben bei Fragen.
 | „Falsches Passwort. Bitte erneut versuchen." | Tippfehler oder Passwort wurde geändert | Erneut eingeben; nach Passwort-Wechsel Tab schließen und neu öffnen ([[Login und Passwortschutz]]) |
 | Barcode scannt schlecht/nicht | Ruhezonen überlagert, zu klein gedruckt, Kontrast zu gering | In tatsächlicher Größe drucken; Vorlagenbereich hinter dem Barcode frei halten; Testschilder mit echtem Scanner prüfen |
 | Schilder fehlen im ZIP | Fehler bei einzelnen Einträgen (rot im Protokoll) | Protokoll prüfen, Einträge korrigieren, Lauf wiederholen |
+| „Zeichen an Position N ist kein ASCII“ | Code enthält Umlaute oder Sonderzeichen, die die Barcode-Bibliothek nicht ins Balkenmuster übernimmt (nur Klartext) | ASCII-Zeichen verwenden (A–Z, 0–9, Bindestrich etc.) |
+| „Der Code passt nicht in die gewählte Symbologie (zu lang)“ | Barcode zu lang für sauberes Schild | Code kürzen oder Barcode-Größe in der [[Konfiguration]] anpassen |
+| „Die Prüfziffer stimmt nicht“ | Letzte Ziffer war eine manuell angehängte Prüfziffer | Letzte Ziffer weglassen — sie wird automatisch berechnet |
 
 ## Vor dem Großlauf (Checkliste)
 
