@@ -1,5 +1,32 @@
 # Vorlagen und Einträge
 
+## Vorlagen-Galerie nutzen
+
+Die **Vorlagen-Galerie** (Karte „1 Vorlage") zeigt alle Vorlagen, die im
+Ordner `public/templates/` hinterlegt sind — anklicken genügt, kein
+Datei-Dialog nötig.
+
+**Eigene Vorlagen hinterlegen** (Voraussetzung: Zugriff auf das Repo oder
+den lokalen Ordner `apps/web/public/templates/`):
+
+1. PNG-Datei in `apps/web/public/templates/` ablegen.
+2. In derselben Datei `templates.json` registrieren:
+   ```json
+   {
+     "templates": [
+       { "file": "MV-AB.png", "label": "MV Abteilung A–B" },
+       { "file": "MV-C.png", "label": "MV Abteilung C" }
+     ]
+   }
+   ```
+3. Seite neu laden — die Karte erscheint in der Galerie.
+
+**Eigene Datei ohne Hinterlegung:** Die Dropzone darunter nimmt weiterhin
+jedes PNG per Klick oder Drag & Drop. Das hebt die Galerie-Auswahl auf.
+
+Die Vorschau unter der Galerie zeigt immer die aktuell gewählte Vorlage
+mit Name und Pixelgröße.
+
 ## PNG-Vorlage vorbereiten
 
 Die Vorlage ist das fertige Etiketten-Design als PNG; der Barcode wird
@@ -15,9 +42,6 @@ später auf einem freien Bereich davon zentriert.
 - Vorlage nicht beschnitten oder mit Transparenz an kritischen Stellen
   laden; problematische Dateien vorher normalisieren (dazu
   `konvertieren.mjs` in der Haupt-README).
-
-**Hochladen:** Karte „1 Vorlage" → Dropzone anklicken oder PNG
-hineinziehen. Die Vorschau zeigt Dateiname und Pixelgröße.
 
 ## Zielbereich festlegen
 
@@ -36,27 +60,49 @@ Der Zielbereich bestimmt, **wo** auf der Vorlage der Barcode landet
 Ob die Platzierung stimmt, zeigt die Vorschau mit eingezeichnetem
 Zielbereich ([[Vorschau und Erzeugung]]).
 
-## Eintragslisten pflegen
+## Config-Bibliothek: gespeicherte Konfigurationen
 
-**Format** (UTF-8-Textdatei, z. B. `eintraege.txt`):
+Das Dropdown **„Gespeicherte Konfiguration"** (Karte „3 Konfiguration")
+listet alle Configs aus `apps/web/public/configs/`:
 
-```text
-# Kommentarzeilen beginnen mit #
-01A01
-01A02
-02B05
-```
+1. `config.json`-Datei in `apps/web/public/configs/` ablegen
+   (z. B. `gross.json` für große Schilder, `klein.json` für Restposten).
+2. In `configs.json` registrieren:
+   ```json
+   {
+     "configs": [
+       { "file": "gross.json", "label": "Große Schilder" },
+       { "file": "klein.json", "label": "Kleine Schilder" }
+     ]
+   }
+   ```
+3. Im Dropdown wählen — das Formular übernimmt alle Werte.
+   Exportieren/importieren bleibt daneben weiterhin möglich.
 
-Regeln:
+**Tipp:** Die eigene Konfiguration exportieren, als JSON ablegen und in
+die Liste eintragen — so ist sie für alle Kollegen sofort verfügbar.
 
-| Regel | Wirkung |
-|---|---|
-| Ein Lagerplatz pro Zeile | Jede Zeile wird zu einem Schild |
-| Führende Nullen bleiben erhalten | `01A01` bleibt `01A01` |
-| Leerzeilen werden ignoriert | — |
-| Zeilen mit `#` sind Kommentare | werden übersprungen |
-| **Doppelte Einträge = Abbruch** | Fehlermeldung nennt beide Zeilennummern; kein Schild wird doppelt erzeugt |
+## Unterkategorien: Bereiche von Lagerplätzen
 
-**Workflow für neue Vorlage + Liste:** Erst mit 2–3 Testeinträgen
-probieren, Vorschau und (idealerweise) Scanner-Prüfung — erst dann den
-vollständigen Bestand erzeugen.
+Ab Karte „2 Lagerplätze" per **„Mehrere Bereiche"** aktivierbar:
+
+- Jede Unterkategorie besteht aus **Start**, **Ende** und einem
+  **Konfigurations-Dropdown**.
+- Der Bereich wird aufsteigend inklusive expandiert: `01A01` bis `01A03`
+  ergibt `01A01`, `01A02`, `01A03`.
+- Das Ziffern-Suffix muss **gleich lang** sein (führende Nullen:
+  `01A01 → 01A09`, nicht `01A1 → 01A9`).
+- **„+ Unterkategorie"** legt weitere Bereiche an — z. B. eine pro
+  Abteilung oder Regalreihe. Jede kann eine eigene Konfiguration haben
+  (unterschiedliche Vorlagen-Größen pro Abteilung).
+- Leere Unterkategorien (Start und Ende leer) werden übersprungen.
+- **Duplikate über Unterkategorien hinweg** brechen die Erzeugung ab —
+  so entstehen nie zwei Schilder mit demselben Barcode.
+- Maximale Größen: 10 000 Einträge pro Bereich, 10 Unterkategorien.
+
+## Eintragslisten pflegen (.txt)
+
+- UTF-8, eine Zeile pro Platz, `#` am Zeilenanfang = Kommentar.
+- Beim Laden mit genau **einem** Eintrag landet dieser direkt im
+  Einzelfeld; bei mehreren Einträgen den Mehrfach-Modus nutzen
+  (Hinweis erscheint im Protokoll).

@@ -4,10 +4,14 @@
 
 Bevor du hunderte Schilder erzeugst, prüfe **einen** Eintrag:
 
-1. Eintrag im Auswahlfeld wählen (gefüllt aus der Eintragsliste).
+1. Im Einzelfeld (Karte „2") einen Lagerplatz eingeben — oder im
+   Mehrfach-Modus den ersten Eintrag der ersten Unterkategorie nutzen.
 2. Optional: **„Zielbereich einzeichnen"** — eine gestrichelte Linie
    zeigt, in welchem Bereich der Barcode zentriert wird.
 3. **„Vorschau erzeugen"** klicken.
+4. **Klick auf das Bild** öffnet die **Großansicht** (Lightbox) —
+   praktisch, um kleine Details zu prüfen. Schließen per Klick auf eine
+   freie Stelle, das × oder die Taste **Esc**.
 
 **Prüfen:**
 
@@ -21,25 +25,33 @@ Die gestrichelte Linie nutzt die Akzentfarbe des aktiven Designs.
 ## Alle Schilder erzeugen (Karte „5 Erzeugen")
 
 1. **„Alle Schilder erzeugen"** klicken (aktiv, sobald eine Vorlage
-   geladen ist und mindestens ein gültiger Eintrag existiert).
+   gewählt ist und mindestens ein gültiger Eintrag bzw. Bereich existiert).
 2. Der Fortschrittsbalken zeigt den Lauf; jede erzeugte Datei steht im
-   Protokoll („Erstellt: …").
-3. Enthält die Liste doch ein Duplikat, bricht der Lauf sofort mit
-   Zeilennummern ab — die Liste korrigieren und erneut starten.
+   Protokoll („Erstellt: …"). Bei mehreren **Unterkategorien** werden
+   alle Bereiche nacheinander abgearbeitet — jede mit ihrer gewählten
+   Konfiguration.
+3. Enthält die Eingabe doch ein Duplikat (auch über Unterkategorien
+   hinweg), bricht der Lauf sofort mit einer Meldung ab — korrigieren
+   und erneut starten.
 4. Fehler bei einzelnen Einträgen (z. B. unkodierbare Zeichen) stehen im
    Protokoll und stoppen den Lauf nicht — die restlichen Schilder
    werden normal erzeugt.
+5. Fehlt die Config-Datei einer Unterkategorie (im Dropdown gewählt,
+   aber nicht hinterlegt), greift automatisch die globale Konfiguration;
+   eine Warnung erscheint im Protokoll.
 
 ## Ergebnisse verwalten (Karte „6 Ergebnisse")
 
 - Jedes fertige Schild erscheint als Thumbnail mit Dateinamen.
+- **Klick auf das Thumbnail** öffnet die Großansicht (Lightbox).
 - **↓** lädt ein einzelnes PNG herunter.
 - Ein neuer Lauf ersetzt die bisherigen Ergebnisse.
 
 ## ZIP herunterladen
 
-**„Alle als ZIP herunterladen"** packt alle Schilder des letzten Laufs in
-`lagerplatz-schilder.zip` (unkomprimiert gespeichert, nur gebündelt).
+**„Alle als ZIP herunterladen"** (der bewusst **große** Button) packt alle
+Schilder des letzten Laufs in `lagerplatz-schilder.zip` (unkomprimiert
+gespeichert, nur gebündelt).
 
 ## Drucken — die Regeln
 
