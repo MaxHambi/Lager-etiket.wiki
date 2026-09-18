@@ -42,11 +42,16 @@ Zielbereich ändert.
 ## config.json laden / exportieren / zurücksetzen
 
 - **Exportieren**: Speichert die aktuellen Formularwerte als
-  `config.json` — identisch zum Format von `barcode.ps1`/`barcode.mjs`.
+  `config.json` — kompatibel zum `lager`-CLI (`pnpm cli generate`).
 - **Laden**: Spielt eine `config.json` ein (z. B. eine pro Vorlage, wie
   `config-MV-C.json`).
-- **Zurücksetzen**: Formular auf Standardwerte (und das Zielbereichs-
-  Autopräfix wieder aktiv).
+- **Zurücksetzen**: Formular auf die Standardwerte (`DEFAULT_CONFIG` der
+  Bibliothek) zurücksetzen.
+
+**Zielbereich automatisch bleibt erhalten**: Der Zustand der Checkbox
+„Zielbereich automatisch" wird lokal gespeichert und überlebt einen
+Neuladen der Seite — genau wie das Overlay („Zielbereich einzeichnen")
+und die zuletzt gewählte Vorlage.
 
 Typische Feld-Zuordnung „Was will ich ändern?":
 

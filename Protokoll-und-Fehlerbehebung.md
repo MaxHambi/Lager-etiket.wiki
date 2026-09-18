@@ -19,7 +19,8 @@ Laufs oder zum Weitergeben bei Fragen.
 
 | Meldung / Symptom | Ursache | Lösung |
 |---|---|---|
-| „Doppelter Eintrag … in Zeile N (zuerst in Zeile M)" | Dieselbe Platznummer steht zweimal in der Liste | Duplikat entfernen — bewusste Sperre gegen doppelte Schilder |
+| „Ungültige Lagerplatz-Codes gefunden — Unterkategorie N, Position M: …" | Ein Code in dieser Unterkategorie ist ungültig (Position zählt innerhalb der Kategorie) | Im Protokoll lokalisieren, Code korrigieren, Lauf wiederholen |
+| „Doppelte Lagerplätze über Unterkategorien hinweg: "01A02" in Unterkategorie 1 und Unterkategorie 2" | Dieselbe Platznummer steht in mehreren Unterkategorien | Duplikat entfernen — bewusste Sperre gegen doppelte Schilder; die Meldung nennt alle beteiligten Unterkategorien |
 | „Zielbereich … reicht über die Vorlagengröße … hinaus" (gelb) | Zielbereich passt nicht zur geladenen Vorlage (z. B. andere Vorlage als beim letzten Mal) | [[Konfiguration]]: „Zielbereich automatisch" anwählen oder Links/Oben/Breite/Höhe anpassen |
 | „Bitte eine PNG-Bilddatei als Vorlage auswählen." | Falscher Dateityp in die Dropzone gezogen | PNG-Vorlage verwenden |
 | „Vorlage konnte nicht geladen werden." | Beschädigtes/exotisches PNG | Datei neu exportieren oder über `konvertieren.mjs` normalisieren (Haupt-README) |

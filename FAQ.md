@@ -24,7 +24,9 @@ und wird kleiner.
 
 Bewusstes Sicherheitsmerkmal: Zwei Schilder mit demselben Barcode im
 Umlauf sind ein Lager-Chaos. Die Prüfung läuft über alle Unterkategorien
-hinweg; die Fehlermeldung nennt den doppelten Code. Details:
+hinweg; die Fehlermeldung nennt den doppelten Code **und alle
+beteiligten Unterkategorien**. In der CLI (`--file`) werden zusätzlich
+die Zeilennummern der .txt-Datei angegeben. Details:
 [[Protokoll und Fehlerbehebung]].
 
 ### Was macht `validate` anders als `generate`?
