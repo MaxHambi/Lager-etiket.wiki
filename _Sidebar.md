@@ -8,6 +8,15 @@
 - [[Login und Passwortschutz]]
 - [[Protokoll und Fehlerbehebung]]
 
+**Installation & Betrieb**
+
+- [[Lokales Setup]]
+- [[CLI]]
+
+**Nachschlagen**
+
+- [[FAQ]]
+
 ---
 
 **Werkzeuge**

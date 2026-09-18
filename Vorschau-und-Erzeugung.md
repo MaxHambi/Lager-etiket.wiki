@@ -67,3 +67,9 @@ gespeichert, nur gebündelt).
 4. Vor dem Großlauf: [[Protokoll und Fehlerbehebung]] und die
    Produktionsprüfung in der Haupt-README beachten (Scanner-Test unter
    realer Beleuchtung, auf dem echten Material).
+
+## Gleiches Ergebnis in der CLI
+
+Wer die Erzeugung automatisieren will, nutzt die [[CLI]]: `lager generate`
+erzeugt aus denselben Einträgen und derselben Konfiguration **pixelgleiche**
+Schilder — beide Wege teilen sich die Rendering-Engine (etiket, Code 128).

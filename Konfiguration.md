@@ -92,3 +92,9 @@ Start automatisch her:
 Über den Browser-Datenschutz (Cookies/Site-Daten löschen) werden auch
 diese Einstellungen entfernt — das Tool funktioniert danach trotzdem
 normal, nur ohne Merkung.
+
+## Konfiguration in der CLI
+
+Die CLI (`lager generate`, siehe [[CLI]]) nutzt dieselbe `config.json` —
+per `--config` kann ein abweichender Pfad übergeben werden. Ohne Angabe
+gilt die Standard-Konfiguration des Projekts, identisch zur Web-App.

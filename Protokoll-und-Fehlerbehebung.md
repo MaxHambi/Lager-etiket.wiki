@@ -39,3 +39,8 @@ Laufs oder zum Weitergeben bei Fragen.
 4. Mit den real verwendeten Scannern, unter realer Beleuchtung und auf dem
    echten Material prüfen.
 5. Erst dann den vollständigen Bestand erzeugen.
+
+## Weiterführend
+
+- Häufige Fragen gebündelt: [[FAQ]]
+- Schilder per Skript erzeugen: [[CLI]]
